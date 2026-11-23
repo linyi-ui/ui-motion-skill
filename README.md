@@ -1,6 +1,6 @@
 ﻿# UI/UX 动效交互 Skill
 
-[![version](https://img.shields.io/badge/version-0.47-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-206_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
+[![version](https://img.shields.io/badge/version-0.48-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-209_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
 
 给 AI 编码助手（Claude Code、Codex、Cursor 等）用的动效技能包。
 
@@ -89,6 +89,7 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 第40期 | 6 个发帖动效（按原片复刻）：网格切换、点开大图、发帖面板、头像写备注、链接分享面板、发布成功彩带 | [发帖动效-原片复刻.md](prompts/发帖动效-原片复刻.md) |
 | 第41期 | 4 个通用动效（按原片复刻）：右滑完成、下拉新增、捏合返回、空状态形变 | [通用列表动效.md](prompts/通用列表动效.md) |
 | 第42期 | 3 个输入反馈动效（按原片复刻）：金额弹性放大、底部面板展开、验证码成功 | [输入反馈动效.md](prompts/输入反馈动效.md) |
+| 第43期 | 3 个地图找店动效：图钉点开成卡、图钉依次落下、缩放聚散 | [地图找店动效.md](prompts/地图找店动效.md) |
 | 加餐 | 2 个弹出交互：按钮长出菜单、卡片展开详情 | [弹出交互.md](prompts/弹出交互.md) |
 | 加餐 | 4 个加载动效：AI 出图显影、图标扇形下载、视频缓冲、外卖接力进度 | [加载动效加餐.md](prompts/加载动效加餐.md) |
 
@@ -276,6 +277,9 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 207 | 金额弹性放大 Amount Spring | 记账/转账里输入金额，每位数字都要有反馈 |
 | 208 | 底部面板展开 Sheet Spring | 迷你底部面板拖开成整页 |
 | 209 | 验证码成功 OTP Success | 验证码填完显示成功 |
+| 210 | 图钉点开成卡 Pin Expand | 地图上点一个地点要看详情（图钉长成卡片） |
+| 211 | 图钉依次落下 Pin Rain | 地图一次性铺开一批附近地点 |
+| 212 | 缩放聚散 Map Cluster | 地图上点位密集、缩小聚成团放大展开 |
 
 **完整动效库**：[motions.md](skills/ui-motion/references/motions.md)
 
@@ -311,6 +315,8 @@ AI 写完代码后会按检查清单逐条自检：
 ---
 
 ## 更新记录
+
+- **v0.48**（2026-11-23）：第43期 · 3 个地图找店动效（图钉点开成卡 / 图钉依次落下 / 缩放聚散），按 60fps.design 原片逐帧复刻；motions 新增 210–212，场景判断表新增 3 行，新增 prompts/地图找店动效.md。
 
 - **v0.38**（2026-11-14）：第35期 · 6 个设置流程动效（开关联动展开、选项展开、档位横滑、数字步进、设置完成、主题切换），动效库扩充到 167 个，新增「开关和撑开必须同一拍、吸附步长要等于刻度间距、扩散半径按到最远角算」等 6 条经验。
 - **v0.41**（2026-11-18）：第38期 · 6 个阅读器动效（拖页角翻页、长按划线高亮、划词菜单、章节目录滑出、字号调节重排、合书收进书架），动效库扩充到 185 个，新增 prompts/阅读器动效.md。
