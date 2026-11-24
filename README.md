@@ -1,6 +1,6 @@
-﻿# UI/UX 动效交互 Skill
+# UI/UX 动效交互 Skill
 
-[![version](https://img.shields.io/badge/version-0.48-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-209_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
+[![version](https://img.shields.io/badge/version-0.49-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-212_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
 
 给 AI 编码助手（Claude Code、Codex、Cursor 等）用的动效技能包。
 
@@ -90,6 +90,7 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 第41期 | 4 个通用动效（按原片复刻）：右滑完成、下拉新增、捏合返回、空状态形变 | [通用列表动效.md](prompts/通用列表动效.md) |
 | 第42期 | 3 个输入反馈动效（按原片复刻）：金额弹性放大、底部面板展开、验证码成功 | [输入反馈动效.md](prompts/输入反馈动效.md) |
 | 第43期 | 3 个地图找店动效：图钉点开成卡、图钉依次落下、缩放聚散 | [地图找店动效.md](prompts/地图找店动效.md) |
+| 第44期 | 3 个加购动效（按原片复刻）：加购飞入、购物车抽屉、数量变形 | [加购动效.md](prompts/加购动效.md) |
 | 加餐 | 2 个弹出交互：按钮长出菜单、卡片展开详情 | [弹出交互.md](prompts/弹出交互.md) |
 | 加餐 | 4 个加载动效：AI 出图显影、图标扇形下载、视频缓冲、外卖接力进度 | [加载动效加餐.md](prompts/加载动效加餐.md) |
 
@@ -316,6 +317,7 @@ AI 写完代码后会按检查清单逐条自检：
 
 ## 更新记录
 
+- **v0.49**（2026-11-24）：第44期 · 3 个加购动效（加购飞入 / 购物车抽屉 / 数量变形），按 60fps.design 原片逐帧复刻；motions 新增 213–215，场景判断表新增 3 行，新增 prompts/加购动效.md。重点：加购的"因果链"（缩略图从哪来、飞去哪、落点怎么回应）比按钮本身好不好看更重要；抽屉必须背景后缩+压暗两层一起给；数量控件要在原按钮上形变，不能换新控件。
 - **v0.48**（2026-11-23）：第43期 · 3 个地图找店动效（图钉点开成卡 / 图钉依次落下 / 缩放聚散），按 60fps.design 原片逐帧复刻；motions 新增 210–212，场景判断表新增 3 行，新增 prompts/地图找店动效.md。
 
 - **v0.38**（2026-11-14）：第35期 · 6 个设置流程动效（开关联动展开、选项展开、档位横滑、数字步进、设置完成、主题切换），动效库扩充到 167 个，新增「开关和撑开必须同一拍、吸附步长要等于刻度间距、扩散半径按到最远角算」等 6 条经验。
