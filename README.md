@@ -1,6 +1,6 @@
 # UI/UX 动效交互 Skill
 
-[![version](https://img.shields.io/badge/version-0.52-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-226_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
+[![version](https://img.shields.io/badge/version-0.53-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-230_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
 
 给 AI 编码助手（Claude Code、Codex、Cursor 等）用的动效技能包。
 
@@ -93,6 +93,7 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 第44期 | 3 个加购动效（按原片复刻）：加购飞入、购物车抽屉、数量变形 | [加购动效.md](prompts/加购动效.md) |
 | 第47期 | 3 个常用动效：下拉刷新、点图放大、底部弹窗 | [三个常用动效.md](prompts/三个常用动效.md) |
 | 第47期 | 3 个订单动效：订单状态推进、配送轨迹、收据展开 | [订单动效.md](prompts/订单动效.md) |
+| 第48期 | 4 个会员积分动效：等级跨档、积分抵扣、积分兑换、明细翻出 | [会员积分动效.md](prompts/会员积分动效.md) |
 | 第46期 | 6 个列表整理动效（按原片复刻）：长按多选、批量塌陷、撤销恢复、星标收藏、列表展开、行内插入 | [列表整理动效.md](prompts/列表整理动效.md) |
 | 加餐 | 2 个弹出交互：按钮长出菜单、卡片展开详情 | [弹出交互.md](prompts/弹出交互.md) |
 | 加餐 | 4 个加载动效：AI 出图显影、图标扇形下载、视频缓冲、外卖接力进度 | [加载动效加餐.md](prompts/加载动效加餐.md) |
@@ -284,6 +285,10 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 210 | 图钉点开成卡 Pin Expand | 地图上点一个地点要看详情（图钉长成卡片） |
 | 211 | 图钉依次落下 Pin Rain | 地图一次性铺开一批附近地点 |
 | 212 | 缩放聚散 Map Cluster | 地图上点位密集、缩小聚成团放大展开 |
+| 225 | 等级跨档 Tier Ascent | 积分/成长值攒到等级分档线，整条进度条从节点往两边染金 |
+| 226 | 积分抵扣 Points Offset | 结算页用积分抵钱，抵扣行从合计上方撑开、两个数字反向滚 |
+| 227 | 积分兑换 Redeem Pull | 积分商城兑换券，粒子从余额飞出、按钮摊成券 |
+| 228 | 明细翻出 Ledger Flip | 余额卡就地翻面展开积分流水 |
 
 **完整动效库**：[motions.md](skills/ui-motion/references/motions.md)
 
@@ -320,7 +325,7 @@ AI 写完代码后会按检查清单逐条自检：
 
 ## 更新记录
 
-- **v0.52**（2026-11-30）：第47期 · 3 个订单动效（订单状态推进 / 配送轨迹 / 收据展开），三个动效串成同一单从头走到尾；motions 新增 222–224，场景判断表新增 3 行，新增 prompts/订单动效.md。重点：胶囊必须同一个元素被压扁再撑开而不是换新的；车必须沿 SVG 路径真实走向移动、和倒计时环共用同一进度；收据要宽度先变高度后变、折痕抹平、斜着盖章。
+- **v0.53**（2026-12-02）：第48期 · 4 个会员积分动效（等级跨档 / 积分抵扣 / 积分兑换 / 明细翻出），四个动效串成同一张会员卡：攒分跨档 → 结算抵扣 → 商城兑换 → 翻明细。motions 新增 225–228，场景判断表新增 4 行，anti-cheap 新增「会员积分」一节，新增 prompts/会员积分动效.md。重点：跨档染金必须从分档节点往两边走、不是从左往右填；抵扣行要从合计上方撑开把合计顶下去；兑换粒子从余额数字出发不是凭空冒；明细翻板正面先收背面后长、两边不能同时翻。`r`n- **v0.52**（2026-11-30）：第47期 · 3 个订单动效（订单状态推进 / 配送轨迹 / 收据展开），三个动效串成同一单从头走到尾；motions 新增 222–224，场景判断表新增 3 行，新增 prompts/订单动效.md。重点：胶囊必须同一个元素被压扁再撑开而不是换新的；车必须沿 SVG 路径真实走向移动、和倒计时环共用同一进度；收据要宽度先变高度后变、折痕抹平、斜着盖章。
 - **v0.51**（2026-11-30）：第47期新增三条场景提示词，补充下拉不足时取消、照片拖回原格和头像面板关闭的处理。三个已有动效继续使用原条目。
 - **v0.50**（2026-11-29）：第46期 · 6 个列表整理动效（长按多选 / 批量塌陷 / 撤销恢复 / 星标收藏 / 列表展开 / 行内插入），按 60fps.design 原片逐帧复刻；motions 新增 216-221，场景判断表新增 6 行，新增 prompts/列表整理动效.md。重点：浮起和出勾选必须分两拍、错峰塌陷不能留空洞、撤销要回到各自原位置、先缩再放大才是蓄力。
 - **v0.49**（2026-11-24）：第44期 · 3 个加购动效（加购飞入 / 购物车抽屉 / 数量变形），按 60fps.design 原片逐帧复刻；motions 新增 213–215，场景判断表新增 3 行，新增 prompts/加购动效.md。重点：加购的"因果链"（缩略图从哪来、飞去哪、落点怎么回应）比按钮本身好不好看更重要；抽屉必须背景后缩+压暗两层一起给；数量控件要在原按钮上形变，不能换新控件。
