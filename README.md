@@ -1,6 +1,6 @@
 # UI/UX 动效交互 Skill
 
-[![version](https://img.shields.io/badge/version-0.56-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-240_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
+[![version](https://img.shields.io/badge/version-0.57-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-243_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
 
 给 AI 编码助手（Claude Code、Codex、Cursor 等）用的动效技能包。
 
@@ -94,6 +94,7 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 第47期 | 3 个常用动效：下拉刷新、点图放大、底部弹窗 | [三个常用动效.md](prompts/三个常用动效.md) |
 | 第47期 | 3 个订单动效：订单状态推进、配送轨迹、收据展开 | [订单动效.md](prompts/订单动效.md) |
 | 第51期 | 4 个顺手交互：起终点换位、滑动引用、连续划选、返回原位 | [顺手交互.md](prompts/顺手交互.md) |
+| 第52期 | 3 个手势细节，跨夜拨环、字母定位、上滑取消 | [手势细节.md](prompts/手势细节.md) |
 | 第50期 | 3 个实用交互动效：拖拽合并、放宽筛选、日程避让 | [实用交互动效.md](prompts/实用交互动效.md) |
 | 第49期 | 3 个优惠券动效：领券撕下、最优券匹配、到店核销打孔 | [优惠券动效.md](prompts/优惠券动效.md) |
 | 第48期 | 4 个会员积分动效：等级跨档、积分抵扣、积分兑换、明细翻出 | [会员积分动效.md](prompts/会员积分动效.md) |
@@ -299,6 +300,9 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 236 | 滑动引用 Swipe to Reply | 在聊天里选定一句话回复 |
 | 237 | 连续划选 Range Sweep | 连续选取多行并允许退回 |
 | 238 | 返回原位 Return to Place | 长文回顶后返回原来的阅读位置 |
+| 239 | 跨夜拨环 Overnight Dial | 睡眠计划或值班时段跨过午夜 |
+| 240 | 字母定位 Index Scrub | 在长城市列表或通讯录中按字母定位 |
+| 241 | 上滑取消 Voice Cancel | 按住说话后仍可改为取消 |
 
 **完整动效库**：[motions.md](skills/ui-motion/references/motions.md)
 
@@ -335,6 +339,7 @@ AI 写完代码后会按检查清单逐条自检：
 
 ## 更新记录
 
+- **v0.57**（2026-12-07）第52期新增跨夜拨环、字母定位、上滑取消（239–241）。三条指令均通过独立手机页面触控模拟。
 - **v0.56**（2026-12-05）第51期新增起终点换位、滑动引用、连续划选、返回原位（235–238）。四条提示词分别做了手机页面触屏模拟。
 - **v0.55**（2026-12-04）第50期新增拖拽合并、放宽筛选、日程避让（232–234）。三条提示词经独立手机页面复现，覆盖取消、条件保留和时间边界。
 - **v0.54**（2026-12-03）：第49期 · 3 个优惠券动效（领券撕下 / 最优券匹配 / 到店核销打孔），串成同一张券的一生：撕下来领到 → 结算时择优用掉 → 到店扫码作废。motions 新增 229–231，场景判断表新增 3 行，anti-cheap 新增「优惠券」一节，新增 prompts/优惠券动效.md。重点：撕口必须跟着手指、可停可回推，撕过的部分翘起露锯齿、纸面留缺口（不是淡出）；多张券要逐张比价、选中后折进优惠行，合计和贴入同一条时间线；核销打孔必须真镂空 + 纸厚边，剪角单独一拍，券最终收进「已使用」。
