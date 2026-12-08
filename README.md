@@ -1,6 +1,6 @@
 # UI/UX 动效交互 Skill
 
-[![version](https://img.shields.io/badge/version-0.57-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-243_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
+[![version](https://img.shields.io/badge/version-0.58-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-244_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
 
 给 AI 编码助手（Claude Code、Codex、Cursor 等）用的动效技能包。
 
@@ -95,6 +95,7 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 第47期 | 3 个订单动效：订单状态推进、配送轨迹、收据展开 | [订单动效.md](prompts/订单动效.md) |
 | 第51期 | 4 个顺手交互：起终点换位、滑动引用、连续划选、返回原位 | [顺手交互.md](prompts/顺手交互.md) |
 | 第52期 | 3 个手势细节，跨夜拨环、字母定位、上滑取消 | [手势细节.md](prompts/手势细节.md) |
+| 第53期 | 3 个联动细节：折叠日历、三态勾选、滑动确认 | [联动细节.md](prompts/联动细节.md) |
 | 第50期 | 3 个实用交互动效：拖拽合并、放宽筛选、日程避让 | [实用交互动效.md](prompts/实用交互动效.md) |
 | 第49期 | 3 个优惠券动效：领券撕下、最优券匹配、到店核销打孔 | [优惠券动效.md](prompts/优惠券动效.md) |
 | 第48期 | 4 个会员积分动效：等级跨档、积分抵扣、积分兑换、明细翻出 | [会员积分动效.md](prompts/会员积分动效.md) |
@@ -339,6 +340,7 @@ AI 写完代码后会按检查清单逐条自检：
 
 ## 更新记录
 
+- **v0.58**（2026-12-08）第53期新增折叠日历、三态勾选、滑动确认（242–244）。三条的共同点是「一个控件动了，旁边的东西怎么接住」：逐行变高而不是整体缩放、部分完成要有半满态、不可逆操作要能中途反悔。三条均交独立手机页面按原文复现。
 - **v0.57**（2026-12-07）第52期新增跨夜拨环、字母定位、上滑取消（239–241）。三条指令均通过独立手机页面触控模拟。
 - **v0.56**（2026-12-05）第51期新增起终点换位、滑动引用、连续划选、返回原位（235–238）。四条提示词分别做了手机页面触屏模拟。
 - **v0.55**（2026-12-04）第50期新增拖拽合并、放宽筛选、日程避让（232–234）。三条提示词经独立手机页面复现，覆盖取消、条件保留和时间边界。
