@@ -1,6 +1,6 @@
 # UI/UX 动效交互 Skill
 
-[![version](https://img.shields.io/badge/version-0.58-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-244_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
+[![version](https://img.shields.io/badge/version-0.59-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-250_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
 
 给 AI 编码助手（Claude Code、Codex、Cursor 等）用的动效技能包。
 
@@ -96,6 +96,7 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 第51期 | 4 个顺手交互：起终点换位、滑动引用、连续划选、返回原位 | [顺手交互.md](prompts/顺手交互.md) |
 | 第52期 | 3 个手势细节，跨夜拨环、字母定位、上滑取消 | [手势细节.md](prompts/手势细节.md) |
 | 第53期 | 3 个联动细节：折叠日历、三态勾选、滑动确认 | [联动细节.md](prompts/联动细节.md) |
+| 第54期 | 十种开关：液态玻璃、果冻弹跳、金属拨杆、昼夜山谷、相机光圈、黑胶唱机、拉绳夜灯、机械键帽、磁力微珠、机械翻牌 | [十种开关.md](prompts/十种开关.md) |
 | 第50期 | 3 个实用交互动效：拖拽合并、放宽筛选、日程避让 | [实用交互动效.md](prompts/实用交互动效.md) |
 | 第49期 | 3 个优惠券动效：领券撕下、最优券匹配、到店核销打孔 | [优惠券动效.md](prompts/优惠券动效.md) |
 | 第48期 | 4 个会员积分动效：等级跨档、积分抵扣、积分兑换、明细翻出 | [会员积分动效.md](prompts/会员积分动效.md) |
@@ -115,7 +116,7 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 02 | 卡片展开 Expand Card | 列表卡片进入详情 |
 | 03 | 点赞爆粒子 Like Burst | 点赞、收藏、关注 |
 | 04 | 提交按钮三连变 Submit Morph | 提交、支付、保存等待结果 |
-| 05 | 果冻开关 Jelly Toggle | 设置开关、深色模式切换 |
+| 05 | 果冻开关 Jelly Toggle | 设置开关、深色模式切换，另见第54期「果冻弹跳」 |
 | 06 | 长按确认 Hold to Confirm | 删除、注销等危险操作 |
 | 07 | 下拉刷新 Pull to Refresh | 信息流、消息列表拉取新内容 |
 | 08 | 左滑删除 Swipe to Delete | 列表单行快捷删除、归档 |
@@ -210,7 +211,7 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 97 | 下拉操作菜单 Popover Menu | 右上角「⋯」锚定按钮展开，菜单项错落淡入 |
 | 98 | 长按上下文菜单 Context Menu | 长按卡片浮起 + 背景压暗，菜单从卡片下方弹出 |
 | 99 | 底部操作表 Action Sheet | 分享等操作从底部上滑升起，选项错落登场 |
-| 100 | 黑胶封面旋转 Vinyl Spin | 音乐播放页点播放，黑胶从封面后滑出、唱针落下、暂停阻尼减速 |
+| 100 | 黑胶封面旋转 Vinyl Spin | 音乐播放页点播放，黑胶从封面后滑出、唱针落下、暂停阻尼减速，另见第54期「黑胶唱机」 |
 | 101 | 歌词逐行高亮 Lyrics Sync | 歌词页 / KTV 提词器，当前句高亮、放大、列表居中跟随 |
 | 102 | 上滑切歌 Track Swipe | 播放页按住封面往上拖，跟手切下一首，超阈值弹性归位 |
 | 103 | 播放页下滑收起 Player Collapse | 全屏播放页往下拖收起，背景放大变亮，底部留迷你条 |
@@ -266,7 +267,7 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 165 | 数字步进 Stepper Ticker | 每周次数、目标数值加减 |
 | 166 | 设置完成 Setup Complete | 开户、实名、绑卡的等待与完成 |
 | 167 | 主题切换 Theme Swap | 深色模式、主题色切换 |
-| 168 | 温度翻牌 Temp Flip | 天气页温度、气温数字切换 |
+| 168 | 温度翻牌 Temp Flip | 天气页温度、气温数字切换，另见第54期「机械翻牌」 |
 | 169 | 天空跟手滑 Sky Scrub | 天气页换城市、横向切场景 |
 | 170 | 太阳弧线 Sun Arc | 日出日落、一天中的时间段进度 |
 | 171 | 城市翻页 City Deck | 多城市、多地点卡片来回切换 |
@@ -304,6 +305,13 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 239 | 跨夜拨环 Overnight Dial | 睡眠计划或值班时段跨过午夜 |
 | 240 | 字母定位 Index Scrub | 在长城市列表或通讯录中按字母定位 |
 | 241 | 上滑取消 Voice Cancel | 按住说话后仍可改为取消 |
+| 245 | 液态玻璃 Liquid Glass | 透镜滑过有纹理的开关底图 |
+| 246 | 金属拨杆 Metal Toggle | 拟物设备面板的拨杆与指示灯 |
+| 247 | 昼夜山谷 Day and Night | 用山谷昼夜表示浅色和深色模式 |
+| 248 | 相机光圈 Camera Iris | 用镜头叶片表达打开或关闭 |
+| 249 | 拉绳夜灯 Pull Cord Lamp | 点拉绳切换灯光 |
+| 250 | 机械键帽 Rocker Keys | 左右两个互斥的机械按键 |
+| 251 | 磁力微珠 Magnetic Beads | 一束磁珠在凹槽两端聚散 |
 
 **完整动效库**：[motions.md](skills/ui-motion/references/motions.md)
 
@@ -339,6 +347,8 @@ AI 写完代码后会按检查清单逐条自检：
 ---
 
 ## 更新记录
+
+- **v0.59**（2026-12-10）第54期发布十种开关的可复制提示词。新增 245–251，另为 05、100、168 补充弹跳、唱机和翻牌开关变体。
 
 - **v0.58**（2026-12-08）第53期新增折叠日历、三态勾选、滑动确认（242–244）。三条的共同点是「一个控件动了，旁边的东西怎么接住」：逐行变高而不是整体缩放、部分完成要有半满态、不可逆操作要能中途反悔。三条均交独立手机页面按原文复现。
 - **v0.57**（2026-12-07）第52期新增跨夜拨环、字母定位、上滑取消（239–241）。三条指令均通过独立手机页面触控模拟。
