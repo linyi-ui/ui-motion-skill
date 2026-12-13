@@ -1,6 +1,6 @@
 # UI/UX 动效交互 Skill
 
-[![version](https://img.shields.io/badge/version-0.59-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-250_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
+[![version](https://img.shields.io/badge/version-0.61-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-256_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
 
 给 AI 编码助手（Claude Code、Codex、Cursor 等）用的动效技能包。
 
@@ -96,6 +96,7 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 第51期 | 4 个顺手交互：起终点换位、滑动引用、连续划选、返回原位 | [顺手交互.md](prompts/顺手交互.md) |
 | 第52期 | 3 个手势细节，跨夜拨环、字母定位、上滑取消 | [手势细节.md](prompts/手势细节.md) |
 | 第53期 | 3 个联动细节：折叠日历、三态勾选、滑动确认 | [联动细节.md](prompts/联动细节.md) |
+| 第56期 | 6种底部导航动效 | [底部导航动效.md](prompts/底部导航动效.md) |
 | 第55期 | 一个按钮怎么对齐？图标重心、图文居中与滑出取消 | [试听按钮.md](prompts/试听按钮.md) |
 | 第54期 | 十种开关：液态玻璃、果冻弹跳、金属拨杆、昼夜山谷、相机光圈、黑胶唱机、拉绳夜灯、机械键帽、磁力微珠、机械翻牌 | [十种开关.md](prompts/十种开关.md) |
 | 第50期 | 3 个实用交互动效：拖拽合并、放宽筛选、日程避让 | [实用交互动效.md](prompts/实用交互动效.md) |
@@ -313,6 +314,12 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 249 | 拉绳夜灯 Pull Cord Lamp | 点拉绳切换灯光 |
 | 250 | 机械键帽 Rocker Keys | 左右两个互斥的机械按键 |
 | 251 | 磁力微珠 Magnetic Beads | 一束磁珠在凹槽两端聚散 |
+| 252 | 弹球落槽 Spring Landing | 跨项跳转有清晰落点 |
+| 253 | 伸缩展签 Expanding Label | 窄屏底栏仅展开选中项 |
+| 254 | 双线合框 Split Outline | 底栏选择框分成上下两路 |
+| 255 | 机械翻牌 Flip Board | 底栏图标和文字机械翻转 |
+| 256 | 滑动放大 Dock Preview | 长按底栏滑动预览目标 |
+| 257 | 再点回顶 Scroll to Top | 长列表重按当前项回顶 |
 
 **完整动效库**：[motions.md](skills/ui-motion/references/motions.md)
 
@@ -349,6 +356,7 @@ AI 写完代码后会按检查清单逐条自检：
 
 ## 更新记录
 
+- **v0.61**（2026-12-13）第56期新增 252–257，覆盖底部导航切换、拖动预览和列表回顶。
 - **v0.60**（2026-12-11）第55期补充试听按钮与视觉对齐的独立实测提示词，沿用动效库 38。
 - **v0.59**（2026-12-10）第54期发布十种开关的可复制提示词。新增 245–251，另为 05、100、168 补充弹跳、唱机和翻牌开关变体。
 
