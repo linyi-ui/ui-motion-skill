@@ -1,6 +1,6 @@
 # UI/UX 动效交互 Skill
 
-[![version](https://img.shields.io/badge/version-0.62-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-262_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
+[![version](https://img.shields.io/badge/version-0.63-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-268_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
 
 给 AI 编码助手（Claude Code、Codex、Cursor 等）用的动效技能包。
 
@@ -327,6 +327,12 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 261 | 浪头托船 Tide Ride | 游记列表让帆船随水面升起 |
 | 262 | 信封抽信 Letter Lift | 消息列表抽出信纸 |
 | 263 | 落章留印 Stamp Mark | 打卡记录返回后盖章 |
+| 264 | 液态水滴 Liquid Drop | 下拉时拉出一滴水 |
+| 265 | 弹性胶囊 Elastic Pill | 列表顶部短条变加载环 |
+| 266 | 磁力圆球 Magnetic Orbs | 刷新时让小球融合再分离 |
+| 267 | 环形抽丝 Silk Loop | 把下拉距离卷成细线圆环 |
+| 268 | 弹力波浪 Spring Wave | 列表上沿跟手弯曲 |
+| 269 | 立体折叠 Paper Fold | 下拉展开一小叠折纸 |
 
 **完整动效库**：[motions.md](skills/ui-motion/references/motions.md)
 
@@ -363,6 +369,7 @@ AI 写完代码后会按检查清单逐条自检：
 
 ## 更新记录
 
+- **v0.63**（2026-12-14）第57期修订版新增 264–269，小尺寸刷新组件随列表让位，原版保留在存档区。
 - **v0.62**（2026-12-14）第57期新增 258–263，覆盖六种下拉刷新、回推取消和数据到达反馈。
 - **v0.61**（2026-12-13）第56期新增 252–257，覆盖底部导航切换、拖动预览和列表回顶。
 - **v0.60**（2026-12-11）第55期补充试听按钮与视觉对齐的独立实测提示词，沿用动效库 38。
