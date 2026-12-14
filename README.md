@@ -1,6 +1,6 @@
 # UI/UX 动效交互 Skill
 
-[![version](https://img.shields.io/badge/version-0.63-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-268_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
+[![version](https://img.shields.io/badge/version-0.64-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-268_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
 
 给 AI 编码助手（Claude Code、Codex、Cursor 等）用的动效技能包。
 
@@ -96,7 +96,7 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 第51期 | 4 个顺手交互：起终点换位、滑动引用、连续划选、返回原位 | [顺手交互.md](prompts/顺手交互.md) |
 | 第52期 | 3 个手势细节，跨夜拨环、字母定位、上滑取消 | [手势细节.md](prompts/手势细节.md) |
 | 第53期 | 3 个联动细节：折叠日历、三态勾选、滑动确认 | [联动细节.md](prompts/联动细节.md) |
-| 第57期 | 6种下拉刷新动效 | [下拉刷新动效.md](prompts/下拉刷新动效.md) |
+| 第57期 | 12种下拉刷新动效 | [下拉刷新动效.md](prompts/下拉刷新动效.md) |
 | 第56期 | 6种底部导航动效 | [底部导航动效.md](prompts/底部导航动效.md) |
 | 第55期 | 一个按钮怎么对齐？图标重心、图文居中与滑出取消 | [试听按钮.md](prompts/试听按钮.md) |
 | 第54期 | 十种开关：液态玻璃、果冻弹跳、金属拨杆、昼夜山谷、相机光圈、黑胶唱机、拉绳夜灯、机械键帽、磁力微珠、机械翻牌 | [十种开关.md](prompts/十种开关.md) |
@@ -369,6 +369,7 @@ AI 写完代码后会按检查清单逐条自检：
 
 ## 更新记录
 
+- **v0.64**（2026-12-14）第57期合并 12 种下拉刷新，按成片顺序整理已有条目 258–269，总数不变。
 - **v0.63**（2026-12-14）第57期修订版新增 264–269，小尺寸刷新组件随列表让位，原版保留在存档区。
 - **v0.62**（2026-12-14）第57期新增 258–263，覆盖六种下拉刷新、回推取消和数据到达反馈。
 - **v0.61**（2026-12-13）第56期新增 252–257，覆盖底部导航切换、拖动预览和列表回顶。
