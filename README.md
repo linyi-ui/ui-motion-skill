@@ -1,6 +1,6 @@
 # UI/UX 动效交互 Skill
 
-[![version](https://img.shields.io/badge/version-0.64-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-268_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
+[![version](https://img.shields.io/badge/version-0.65-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-274_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
 
 给 AI 编码助手（Claude Code、Codex、Cursor 等）用的动效技能包。
 
@@ -96,6 +96,7 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 第51期 | 4 个顺手交互：起终点换位、滑动引用、连续划选、返回原位 | [顺手交互.md](prompts/顺手交互.md) |
 | 第52期 | 3 个手势细节，跨夜拨环、字母定位、上滑取消 | [手势细节.md](prompts/手势细节.md) |
 | 第53期 | 3 个联动细节：折叠日历、三态勾选、滑动确认 | [联动细节.md](prompts/联动细节.md) |
+| 第58期 | 6种收藏动效 | [收藏动效.md](prompts/收藏动效.md) |
 | 第57期 | 12种下拉刷新动效 | [下拉刷新动效.md](prompts/下拉刷新动效.md) |
 | 第56期 | 6种底部导航动效 | [底部导航动效.md](prompts/底部导航动效.md) |
 | 第55期 | 一个按钮怎么对齐？图标重心、图文居中与滑出取消 | [试听按钮.md](prompts/试听按钮.md) |
@@ -333,6 +334,12 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 267 | 环形抽丝 Silk Loop | 把下拉距离卷成细线圆环 |
 | 268 | 弹力波浪 Spring Wave | 列表上沿跟手弯曲 |
 | 269 | 立体折叠 Paper Fold | 下拉展开一小叠折纸 |
+| 270 | 织带弹出 Ribbon Bookmark | 文章页点书签收藏当前文章 |
+| 271 | 爱心注水 Liquid Heart | 歌曲页点心形收藏 |
+| 272 | 纸张入夹 File Pocket | 把当前资料存进收藏夹 |
+| 273 | 图钉落定 Pin Anchor | 路线详情页标记常走路线 |
+| 274 | 纸角翻折 Dog Ear | 在食谱封面留折角 |
+| 275 | 星线闭合 Star Trace | 给课程加收藏星标 |
 
 **完整动效库**：[motions.md](skills/ui-motion/references/motions.md)
 
@@ -368,6 +375,8 @@ AI 写完代码后会按检查清单逐条自检：
 ---
 
 ## 更新记录
+
+- **v0.65**（2026-12-15）第58期新增六种收藏动效，涵盖收藏、取消和移出松手。
 
 - **v0.64**（2026-12-14）第57期合并 12 种下拉刷新，按成片顺序整理已有条目 258–269，总数不变。
 - **v0.63**（2026-12-14）第57期修订版新增 264–269，小尺寸刷新组件随列表让位，原版保留在存档区。
