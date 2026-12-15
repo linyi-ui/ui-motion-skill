@@ -1,6 +1,6 @@
 # UI/UX 动效交互 Skill
 
-[![version](https://img.shields.io/badge/version-0.65-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-274_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
+[![version](https://img.shields.io/badge/version-0.66-blue?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/releases) [![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/LICENSE) [![motions](https://img.shields.io/badge/动效库-274_个-orange?style=flat-square)](https://github.com/linyi-ui/ui-motion-skill/blob/main/skills/ui-motion/references/motions.md)
 
 给 AI 编码助手（Claude Code、Codex、Cursor 等）用的动效技能包。
 
@@ -334,12 +334,12 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | 267 | 环形抽丝 Silk Loop | 把下拉距离卷成细线圆环 |
 | 268 | 弹力波浪 Spring Wave | 列表上沿跟手弯曲 |
 | 269 | 立体折叠 Paper Fold | 下拉展开一小叠折纸 |
-| 270 | 织带弹出 Ribbon Bookmark | 文章页点书签收藏当前文章 |
-| 271 | 爱心注水 Liquid Heart | 歌曲页点心形收藏 |
-| 272 | 纸张入夹 File Pocket | 把当前资料存进收藏夹 |
-| 273 | 图钉落定 Pin Anchor | 路线详情页标记常走路线 |
-| 274 | 纸角翻折 Dog Ear | 在食谱封面留折角 |
-| 275 | 星线闭合 Star Trace | 给课程加收藏星标 |
+| 270 | 织带书签 Ribbon Bookmark | 文章页点书签收藏当前文章 |
+| 271 | 玻璃爱心 Glass Heart | 歌曲页点心形收藏 |
+| 272 | 归档入夹 File Pocket | 把当前资料存进收藏夹 |
+| 273 | 落针标记 Pin Anchor | 路线详情页标记常走路线 |
+| 274 | 折角留页 Page Curl | 在食谱纸页右下角留折角 |
+| 275 | 机械星标 Star Lock | 给课程加收藏星标 |
 
 **完整动效库**：[motions.md](skills/ui-motion/references/motions.md)
 
@@ -375,6 +375,8 @@ AI 写完代码后会按检查清单逐条自检：
 ---
 
 ## 更新记录
+
+- **v0.66**（2026-12-15）修订第58期收藏动效 270–275，补充织带摆动、双层液面、文档副本入夹、针尖锁定、纸页卷边和五瓣机械星标。
 
 - **v0.65**（2026-12-15）第58期新增六种收藏动效，涵盖收藏、取消和移出松手。
 
