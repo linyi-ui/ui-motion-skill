@@ -2,7 +2,7 @@
 
 给 Claude Code、Codex、Cursor 等 AI 编码助手用的交互动效库。描述你要做的页面，让 AI 按场景选择动效，写出能操作的界面。
 
-**292 个动效** · [视频提示词](prompts/README.md) · [完整索引](skills/ui-motion/references/motions.md) · [v0.70.0 更新记录](CHANGELOG.md) · [MIT](LICENSE)
+**295 个动效** · [视频提示词](prompts/README.md) · [完整索引](skills/ui-motion/references/motions.md) · [v0.71.0 更新记录](CHANGELOG.md) · [MIT](LICENSE)
 
 ## 先试一个效果
 
@@ -12,7 +12,7 @@
 
 | [第 61 期 · 透明玻璃](prompts/透明玻璃动效.md) | [第 60 期 · 删除](prompts/删除动效.md) | [第 59 期 · 滑杆](prompts/滑杆动效.md) |
 | --- | --- | --- |
-| 滤镜滑选、波形取段等 6 种 | 碎纸退稿、纸团入篓等 6 种 | 卷尺定距、液面调光等 6 种 |
+| 玻璃底栏、灵动岛来电等 6 种 | 碎纸退稿、纸团入篓等 6 种 | 卷尺定距、液面调光等 6 种 |
 
 ## 安装
 

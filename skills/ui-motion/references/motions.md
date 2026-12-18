@@ -1,6 +1,6 @@
 # 动效总索引
 
-共 292 个动效。编号 196 留空，旧编号保持不变。点击名称查看实现、参数和提示词。
+共 295 个动效。编号 196 留空，旧编号保持不变。点击名称查看实现、参数和提示词。
 
 [按场景选动效](../SKILL.md)
 
@@ -292,9 +292,12 @@
 | 285 | [松夹落卡 Clip Release（第60期）](motions/反馈与引导.md#m285) | 反馈与引导 |
 | 286 | [卷回录音 Reel Discard（第60期）](motions/反馈与引导.md#m286) | 反馈与引导 |
 | 287 | [纸团入篓 Crumple Drop（第60期）](motions/反馈与引导.md#m287) | 反馈与引导 |
-| 288 | [滤镜滑选 Lens Sweep（第61期）](motions/设置与材质.md#m288) | 设置与材质 |
-| 289 | [拾色回填 Color Catch（第61期）](motions/设置与材质.md#m289) | 设置与材质 |
-| 290 | [波形取段 Range Shuttle（第61期）](motions/设置与材质.md#m290) | 设置与材质 |
-| 291 | [播放贴边 Pocket Player（第61期）](motions/设置与材质.md#m291) | 设置与材质 |
-| 292 | [加号分身 Glass Buds（第61期）](motions/设置与材质.md#m292) | 设置与材质 |
-| 293 | [下拉对译 Translation Shade（第61期）](motions/设置与材质.md#m293) | 设置与材质 |
+| 288 | [滤镜滑选 Lens Sweep（第61期重制版）](motions/设置与材质.md#m288) | 设置与材质 |
+| 289 | [拾色回填 Color Catch（第61期早期示例）](motions/设置与材质.md#m289) | 设置与材质 |
+| 290 | [波形取段 Range Shuttle（第61期早期示例）](motions/设置与材质.md#m290) | 设置与材质 |
+| 291 | [播放贴边 Pocket Player（第61期早期示例）](motions/设置与材质.md#m291) | 设置与材质 |
+| 292 | [加号分身 Glass Buds（第61期早期示例）](motions/设置与材质.md#m292) | 设置与材质 |
+| 293 | [下拉对译 Translation Shade（第61期早期示例）](motions/设置与材质.md#m293) | 设置与材质 |
+| 294 | [iOS 选择弹窗 Glass Selection Menu（第61期）](motions/弹窗与菜单.md#m294) | 弹窗与菜单 |
+| 295 | [浏览器悬浮地址栏 Collapsing Address Bar（第61期）](motions/列表与滚动.md#m295) | 列表与滚动 |
+| 296 | [灵动岛来电 Dynamic Island Call（第61期）](motions/消息与对话.md#m296) | 消息与对话 |
