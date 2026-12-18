@@ -2,7 +2,7 @@
 
 给 Claude Code、Codex、Cursor 等 AI 编码助手用的交互动效库。描述你要做的页面，让 AI 按场景选择动效，写出能操作的界面。
 
-**286 个动效** · [视频提示词](prompts/README.md) · [完整索引](skills/ui-motion/references/motions.md) · [v0.69.0 更新记录](CHANGELOG.md) · [MIT](LICENSE)
+**292 个动效** · [视频提示词](prompts/README.md) · [完整索引](skills/ui-motion/references/motions.md) · [v0.70.0 更新记录](CHANGELOG.md) · [MIT](LICENSE)
 
 ## 先试一个效果
 
@@ -10,9 +10,9 @@
 
 想直接复制提示词，可以从这三期开始。
 
-| [第 58 期 · 收藏](prompts/收藏动效.md) | [第 60 期 · 删除](prompts/删除动效.md) | [第 59 期 · 滑杆](prompts/滑杆动效.md) |
+| [第 61 期 · 透明玻璃](prompts/透明玻璃动效.md) | [第 60 期 · 删除](prompts/删除动效.md) | [第 59 期 · 滑杆](prompts/滑杆动效.md) |
 | --- | --- | --- |
-| 织带书签、玻璃爱心等 6 种 | 碎纸退稿、纸团入篓等 6 种 | 卷尺定距、液面调光等 6 种 |
+| 滤镜滑选、波形取段等 6 种 | 碎纸退稿、纸团入篓等 6 种 | 卷尺定距、液面调光等 6 种 |
 
 ## 安装
 
@@ -54,7 +54,7 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | [数据与图表](skills/ui-motion/references/motions/数据与图表.md) | 数字、图表、健身、天气、翻牌开关 |
 | [影音与阅读](skills/ui-motion/references/motions/影音与阅读.md) | 音乐、黑胶开关、视频播放、阅读器 |
 | [拍摄与发布](skills/ui-motion/references/motions/拍摄与发布.md) | 相机控制、选图、发帖、分享 |
-| [设置与材质](skills/ui-motion/references/motions/设置与材质.md) | 设置流程、主题、毛玻璃、滑杆调节 |
+| [设置与材质](skills/ui-motion/references/motions/设置与材质.md) | 设置流程、主题、毛玻璃、透明玻璃、滑杆调节 |
 | [购物与会员](skills/ui-motion/references/motions/购物与会员.md) | 加购、卡券、积分、订单、收据 |
 | [地图与配送](skills/ui-motion/references/motions/地图与配送.md) | 地图标记、聚散、交换起终点、配送轨迹 |
 
