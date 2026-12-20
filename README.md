@@ -2,7 +2,7 @@
 
 给 Claude Code、Codex、Cursor 等 AI 编码助手用的交互动效库。描述你要做的页面，让 AI 按场景选择动效，写出能操作的界面。
 
-**295 个动效** · [视频提示词](prompts/README.md) · [完整索引](skills/ui-motion/references/motions.md) · [v0.72.0 更新记录](CHANGELOG.md) · [MIT](LICENSE)
+**301 个动效** · [视频提示词](prompts/README.md) · [完整索引](skills/ui-motion/references/motions.md) · [v0.73.0 更新记录](CHANGELOG.md) · [MIT](LICENSE)
 
 ## 先试一个效果
 
@@ -10,9 +10,9 @@
 
 想直接复制提示词，可以从这三期开始。
 
-| [第 61 期 · 透明玻璃](prompts/透明玻璃动效.md) | [第 60 期 · 删除](prompts/删除动效.md) | [第 59 期 · 滑杆](prompts/滑杆动效.md) |
+| [第 62 期 · 侧边栏](prompts/侧边栏动效.md) | [第 61 期 · 透明玻璃](prompts/透明玻璃动效.md) | [第 60 期 · 删除](prompts/删除动效.md) |
 | --- | --- | --- |
-| 折射、反光与跟手形变的 6 种做法 | 碎纸退稿、纸团入篓等 6 种 | 卷尺定距、液面调光等 6 种 |
+| 折页、圆窗、百叶等 6 种 | 折射、反光与跟手形变的 6 种做法 | 碎纸退稿、纸团入篓等 6 种 |
 
 ## 安装
 
@@ -44,7 +44,7 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | [按钮与开关](skills/ui-motion/references/motions/按钮与开关.md) | 点赞、提交、试听、长按确认、果冻与拟物开关 |
 | [收藏与回应](skills/ui-motion/references/motions/收藏与回应.md) | 表情回应、星标、书签、收藏与取消 |
 | [导航与转场](skills/ui-motion/references/motions/导航与转场.md) | 底栏、标签切换、回顶、跨页返回 |
-| [弹窗与菜单](skills/ui-motion/references/motions/弹窗与菜单.md) | 弹层、抽屉、快捷菜单、面板展开 |
+| [弹窗与菜单](skills/ui-motion/references/motions/弹窗与菜单.md) | 弹层、侧边栏、抽屉、快捷菜单、面板展开 |
 | [加载与刷新](skills/ui-motion/references/motions/加载与刷新.md) | 骨架屏、上传、失败重试、下拉刷新 |
 | [列表与滚动](skills/ui-motion/references/motions/列表与滚动.md) | 排序、多选、撤销、折叠、定位 |
 | [卡片与图片](skills/ui-motion/references/motions/卡片与图片.md) | 卡片展开、轮播、缩放、相册网格 |

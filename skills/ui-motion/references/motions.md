@@ -1,6 +1,6 @@
 # 动效总索引
 
-共 295 个动效。编号 196 留空，旧编号保持不变。点击名称查看实现、参数和提示词。
+共 301 个动效。编号 196 留空，旧编号保持不变。点击名称查看实现、参数和提示词。
 
 [按场景选动效](../SKILL.md)
 
@@ -301,3 +301,9 @@
 | 294 | [iOS 选择弹窗 Glass Selection Menu（第61期）](motions/弹窗与菜单.md#m294) | 弹窗与菜单 |
 | 295 | [浏览器悬浮地址栏 Collapsing Address Bar（第61期）](motions/列表与滚动.md#m295) | 列表与滚动 |
 | 296 | [灵动岛来电 Dynamic Island Call（第61期）](motions/消息与对话.md#m296) | 消息与对话 |
+| 297 | [折页展开 Concertina Drawer（第62期）](motions/弹窗与菜单.md#m297) | 弹窗与菜单 |
+| 298 | [弹力拉边 Elastic Edge（第62期）](motions/弹窗与菜单.md#m298) | 弹窗与菜单 |
+| 299 | [转角换面 Corner Pivot（第62期）](motions/弹窗与菜单.md#m299) | 弹窗与菜单 |
+| 300 | [叠卡退让 Deck Retreat（第62期）](motions/弹窗与菜单.md#m300) | 弹窗与菜单 |
+| 301 | [圆窗揭幕 Radial Reveal（第62期）](motions/弹窗与菜单.md#m301) | 弹窗与菜单 |
+| 302 | [百叶翻栏 Louver Wave（第62期）](motions/弹窗与菜单.md#m302) | 弹窗与菜单 |
