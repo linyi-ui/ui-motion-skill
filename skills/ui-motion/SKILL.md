@@ -21,7 +21,7 @@ description: UI/UX动效交互 —— 给 AI 编码助手用的高级交互动�
 | [导航与转场](references/motions/导航与转场.md) | 底栏、标签切换、回顶、跨页返回 |
 | [弹窗与菜单](references/motions/弹窗与菜单.md) | 弹层、侧边栏、抽屉、快捷菜单、面板展开 |
 | [加载与刷新](references/motions/加载与刷新.md) | 骨架屏、上传、失败重试、下拉刷新 |
-| [列表与滚动](references/motions/列表与滚动.md) | 排序、多选、撤销、折叠、定位 |
+| [列表与滚动](references/motions/列表与滚动.md) | 侧滑、排序、多选、撤销、折叠、定位 |
 | [卡片与图片](references/motions/卡片与图片.md) | 卡片展开、轮播、缩放、相册网格 |
 | [表单与筛选](references/motions/表单与筛选.md) | 输入、验证码、搜索、选择器、日历 |
 | [消息与对话](references/motions/消息与对话.md) | 聊天、语音、AI 回复、通知、角标 |
