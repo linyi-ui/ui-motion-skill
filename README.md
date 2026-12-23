@@ -2,7 +2,7 @@
 
 给 Claude Code、Codex、Cursor 等 AI 编码助手用的交互动效库。描述你要做的页面，让 AI 按场景选择动效，写出能操作的界面。
 
-**307 个动效** · [视频提示词](prompts/README.md) · [完整索引](skills/ui-motion/references/motions.md) · [v0.74.0 更新记录](CHANGELOG.md) · [MIT](LICENSE)
+**313 个动效** · [视频提示词](prompts/README.md) · [完整索引](skills/ui-motion/references/motions.md) · [v0.75.0 更新记录](CHANGELOG.md) · [MIT](LICENSE)
 
 ## 先试一个效果
 
@@ -10,9 +10,9 @@
 
 想直接复制提示词，可以从这三期开始。
 
-| [第 62 期 · 侧边栏](prompts/侧边栏动效.md) | [第 61 期 · 透明玻璃](prompts/透明玻璃动效.md) | [第 63 期 · 列表侧滑](prompts/列表侧滑动效.md) |
+| [第 64 期 · 下载按钮](prompts/下载按钮动效.md) | [第 63 期 · 列表侧滑](prompts/列表侧滑动效.md) | [第 62 期 · 侧边栏](prompts/侧边栏动效.md) |
 | --- | --- | --- |
-| 折页、圆窗、百叶等 6 种 | 折射、反光与跟手形变的 6 种做法 | 笔迹划销、滑尺调量等 6 种 |
+| 双盘收带、逐页装订等 6 种 | 笔迹划销、滑尺调量等 6 种 | 折页、圆窗、百叶等 6 种 |
 
 ## 安装
 
@@ -45,7 +45,7 @@ npx skills add https://github.com/linyi-ui/ui-motion-skill
 | [收藏与回应](skills/ui-motion/references/motions/收藏与回应.md) | 表情回应、星标、书签、收藏与取消 |
 | [导航与转场](skills/ui-motion/references/motions/导航与转场.md) | 底栏、标签切换、回顶、跨页返回 |
 | [弹窗与菜单](skills/ui-motion/references/motions/弹窗与菜单.md) | 弹层、侧边栏、抽屉、快捷菜单、面板展开 |
-| [加载与刷新](skills/ui-motion/references/motions/加载与刷新.md) | 骨架屏、上传、失败重试、下拉刷新 |
+| [加载与刷新](skills/ui-motion/references/motions/加载与刷新.md) | 骨架屏、上传、下载按钮、失败重试、下拉刷新 |
 | [列表与滚动](skills/ui-motion/references/motions/列表与滚动.md) | 侧滑、排序、多选、撤销、折叠、定位 |
 | [卡片与图片](skills/ui-motion/references/motions/卡片与图片.md) | 卡片展开、轮播、缩放、相册网格 |
 | [表单与筛选](skills/ui-motion/references/motions/表单与筛选.md) | 输入、验证码、搜索、选择器、日历 |
