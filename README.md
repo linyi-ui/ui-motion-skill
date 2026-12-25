@@ -2,7 +2,7 @@
 
 给 Claude Code、Codex、Cursor 等 AI 编码助手用的交互动效库。描述你要做的页面，让 AI 按场景选择动效，写出能操作的界面。
 
-**313 个动效** · [视频提示词](prompts/README.md) · [完整索引](skills/ui-motion/references/motions.md) · [v0.75.0 更新记录](CHANGELOG.md) · [MIT](LICENSE)
+**319 个动效** · [视频提示词](prompts/README.md) · [完整索引](skills/ui-motion/references/motions.md) · [v0.76.0 更新记录](CHANGELOG.md) · [MIT](LICENSE)
 
 ## 先试一个效果
 
@@ -10,9 +10,9 @@
 
 想直接复制提示词，可以从这三期开始。
 
-| [第 64 期 · 下载按钮](prompts/下载按钮动效.md) | [第 63 期 · 列表侧滑](prompts/列表侧滑动效.md) | [第 62 期 · 侧边栏](prompts/侧边栏动效.md) |
+| [第 64 期 · 下载按钮](prompts/下载按钮动效.md) | [第 63 期 · 列表侧滑](prompts/列表侧滑动效.md) | [第 65 期 · 评分](prompts/评分动效.md) |
 | --- | --- | --- |
-| 双盘收带、逐页装订等 6 种 | 笔迹划销、滑尺调量等 6 种 | 折页、圆窗、百叶等 6 种 |
+| 双盘收带、逐页装订等 6 种 | 笔迹划销、滑尺调量等 6 种 | 表情滑块、半星放大等 6 种 |
 
 ## 安装
 
