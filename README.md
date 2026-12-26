@@ -2,7 +2,7 @@
 
 给 Claude Code、Codex、Cursor 等 AI 编码助手用的交互动效库。描述你要做的页面，让 AI 按场景选择动效，写出能操作的界面。
 
-**319 个动效** · [视频提示词](prompts/README.md) · [完整索引](skills/ui-motion/references/motions.md) · [v0.76.0 更新记录](CHANGELOG.md) · [MIT](LICENSE)
+**325 个动效** · [视频提示词](prompts/README.md) · [完整索引](skills/ui-motion/references/motions.md) · [v0.77.0 更新记录](CHANGELOG.md) · [MIT](LICENSE)
 
 ## 先试一个效果
 
